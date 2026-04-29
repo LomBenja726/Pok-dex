@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokéDex</title>
+    <link rel="icon" href="Pokedex.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css">
+
+
+<body>
+    <div class="main-container">
+        <aside class="left-panel">
+            <div class="header">
+                <div class="dots">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <h2>POKÉDEX</h2>
+            </div>
+            
+            <div class="search-box">
+                <input type="text" id="pokemon-input" placeholder="Nombre o número...">
+                <button id="search-btn">Ver todos</button>
+            </div>
+
+            <div id="pokedex-list" class="pokemon-list">
+                </div>
+        </aside>
+
+        <main id="pokemon-details" class="right-panel">
+            <p class="empty-msg">Seleccioná un Pokémon para ver sus datos</p>
+        </main>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

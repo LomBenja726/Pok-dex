@@ -1,0 +1,120 @@
+body 
+{
+    background-color: #8d857f; /* Fondo gris oscuro del fondo */
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+.main-container 
+{
+    display: grid;
+    grid-template-columns: 350px 400px;
+    gap: 30px;
+}
+
+
+/* Paneles Rojos */
+.left-panel, .right-panel 
+{
+    background-color: #28f1a4;
+    border: 3px solid #a10505;
+    border-radius: 1cqh;
+    padding: 35px;
+    box-shadow: 15px 10px 0px rgba(0,0,0,0.5);
+    height: 600px;
+    overflow: hidden;
+}
+
+
+
+/* Buscador y Lista */
+.search-box input 
+{
+    width: 60%;
+    padding: 10px;
+    border-radius: 66px;
+    border: 2px solid rgb(235, 10, 10);
+}
+
+
+
+.pokemon-list 
+{
+    background-color: #302a2a;
+    margin-top: 12px;
+    height: 500px;
+    overflow-y: scroll;
+    border: 2px solid black;
+}
+
+
+
+.pokemon-item 
+{
+    color: white;
+    padding: 10px;
+    border-bottom: 1px solid #333;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+
+
+.pokemon-item:hover 
+{ background-color: #502424; 
+    color: #cc6b55;
+    font-weight: bold;
+}
+
+
+
+/* Estilos del Detalle (Panel Derecho) */
+.card-data 
+{
+    background-color: #3f3e3f21;
+    color: rgb(250, 248, 248);
+    border-radius: 20px;
+    padding: 10px;
+    height: 95%;
+}
+
+
+.img-container 
+{
+    background-color: #070606;
+    border-radius: px;
+    margin: 20px 0;
+}
+
+
+.img-container img 
+{ 
+    width: 100%; 
+    border-radius: 14px;
+}
+
+
+.stat-bar 
+{
+    background: #b32525;
+    margin: 5px 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+
+
+/* Decoración Pokedex */
+.dot 
+{ 
+    height: 20px; 
+    width: 12px; 
+    border-radius: 50%; 
+    display: inline-block; 
+}
